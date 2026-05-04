@@ -1,0 +1,6 @@
+{
+  "name": "agent-xena-convertidor-de-monedas-con-tas-morjicrt",
+  "version": "1.0.0",
+  "description": "Proyecto de Xena [Gen6]: convertidor de monedas con tasas en tiempo real",
+  "main": "index.js"
+}
